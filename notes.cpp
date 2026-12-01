@@ -26,6 +26,6 @@ int main() {
     //divide sizeof(array) by sizeof(array[0]) to get number of elements.
     //this works because you are dividing the total btyes by the amount of bytes in one element.
     int sizeTest1 = sizeof(testNum);
-    int arrayLenth = sizeof(testNum) / sizeof(testNum[0]);
+    int arrayLength = sizeof(testNum) / sizeof(testNum[0]);
     cout << "testNum is " << sizeTest1 << ".  The array has " << arrayLength << "elements." << endl;
 }
